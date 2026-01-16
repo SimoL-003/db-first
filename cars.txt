@@ -1,0 +1,20 @@
+Modellizzare la struttura di una tabella per memorizzare tutti i dati riguardanti delle auto usate messe in vendita da un concessionario
+
+id - PRIMARY KEY
+telaio - CHAR(17) - UNIQUE - NOT NULL
+targa - CHAR(7) - UNIQUE
+marca - VARCHAR(255) - NOT NULL
+modello - VARCHAR(255) - NOT NULL
+km - MEDIUMINT
+anno_prima_immatricolazione - YEAR
+condizioni - VARCHAR(255)
+prezzo - INT
+garanzia - VARCHAR
+proprietari_precedenti - TINYINT
+categoria_veicolo - VARCHAR(255)
+tipo_cambio - VARCHAR(255)
+motorizzazione - VARCHAR(255)
+classe_ambientale - VARCHAR(255)
+colore - VARCHAR(255)
+optional - TEXT
+descrizione - TEXT
